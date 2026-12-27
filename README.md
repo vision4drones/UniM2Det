@@ -313,7 +313,7 @@ We thank the authors and contributors of PyTorch, MMDetection, and Soft-MoE for 
 
 ## TODO
 
-- [ ] Add paper links, DOI / arXiv information, and complete BibTeX entries.
+- [ ] Add paper links, DOI information, and complete BibTeX entries.
 - [x] Release checkpoints for UniM2Det and UniM2Det-S.
 - [ ] Fill in the model zoo with per-dataset and overall results.
 - [ ] Add dataset download instructions and annotation conversion scripts.
