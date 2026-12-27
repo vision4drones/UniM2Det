@@ -30,7 +30,7 @@ Both models support RGB, IR and RGB-IR inputs, and are trained jointly on DroneV
 
 | Model | Routing | Experts | Config |
 | --- | --- | --- | --- |
-| UniM2Det (PRCV) | HSMS-MoE, hard Top-k | 每种模态 4 个专家，Top-2 激活 | `configs/my_cfg/unim2det_swin-t_pretrain_multi_same_pe_pixmoe_p.py` |
+| UniM2Det (PRCV) | HSMS-MoE, hard Top-k |  4 experts per modality, activate Top-2  | `configs/my_cfg/unim2det_swin-t_pretrain_multi_same_pe_pixmoe_p.py` |
 | UniM2Det-S | HSMS-Soft MoE, soft slot-based | 2 experts, 8 slots | `configs/my_cfg/unim2det_swin-t_pretrain_multi_same_pe_softmoe.py` |
 
 Ablation configs are also provided: `unim2det_swin-t_pretrain_multi_same_pe.py` and `unim2det_swin-t_pretrain_multi_same_pe_avg.py`.
@@ -214,7 +214,7 @@ If you keep the weights elsewhere, change only the single `weights_dir` line at 
 | Model | Checkpoint | Download | Extraction code |
 | --- | --- | --- | --- |
 | UniM2Det (PRCV) | `epoch_15_pix_moe.pth` | [Baidu Netdisk](https://pan.baidu.com/s/1sY2ZrlySHdwuLPIgx8eAzA?pwd=3ydh) | `3ydh` |
-| UniM2Det (PRCV, `ffn_expansion_factor=4`) | `epoch_15_pixmoe424.pth` | [Baidu Netdisk](https://pan.baidu.com/s/1pumdyx8qUGyrZHbObK1Edw?pwd=tk9n) | `tk9n` |
+| UniM2Det (`ffn_expansion_factor=4`) | `epoch_15_pixmoe424.pth` | [Baidu Netdisk](https://pan.baidu.com/s/1pumdyx8qUGyrZHbObK1Edw?pwd=tk9n) | `tk9n` |
 | UniM2Det-S | `epoch_15_soft_moe.pth` | [Baidu Netdisk](https://pan.baidu.com/s/12ZXS9mw_9IkT3rweG3TGrg?pwd=rhig) | `rhig` |
 
 Place the downloaded checkpoints in `weights/checkpoints/`.
